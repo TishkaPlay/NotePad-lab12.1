@@ -87,5 +87,6 @@ namespace NotePad
                 richTextBox1.ForeColor = colorDialog1.Color;
             }
         }
+
     }
 }
